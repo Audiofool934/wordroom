@@ -6,10 +6,20 @@ Prototype: `scripts/prototype_trail.py` (see the last section).
 ## Purpose
 
 Wordroom helps a person learn words and learn about the world at the same time.
-A word list is the entry point.
-The words are met inside real ideas, in passages that are true and that cite their sources.
+The learner's word list guides the choice of reading material.
+Each passage draws on named sources and shows what a word means in a concrete situation.
+Learning a word this way can help someone notice a detail they used to overlook or imagine a possibility they had never considered.
 GRE is one possible word list, not the frame of the product.
 Any list works: an exam list, the terms of a field, the words of a paper you are reading, or another language.
+
+Consider a player who says that jumping in a game feels forgiving.
+Learning the term *coyote time* gives them something specific to look for the next time they play: can they still jump just after stepping off a ledge?
+They can then imagine designing a jump themselves and ask how much time they would give the player.
+
+Sometimes a learner has felt something many times before finding a word for it.
+The right word can help them understand what they feel and explain it to someone else.
+Imagine reading an AI draft and feeling uneasy about the line “You'll understand when you're older.”
+The word *condescending* helps the reader pinpoint what bothers them and tell the AI what they want: “Keep the advice, but take out the suggestion that the reader is too young to understand it.”
 
 A language model does the work that used to need a teacher and a textbook author.
 It picks what to study next, writes or finds the material, checks it, and answers questions about it.
@@ -31,8 +41,8 @@ Plain code does everything that does not need judgment: storage, scheduling, ren
    Pages read finished content from storage, so they open and scroll without waiting for a model.
    Only the tutor answers live.
 5. **Measure what is remembered.**
-   Recall over time is the success signal.
-   Time spent in the app is not.
+   Recall over time shows how well a learner remembers a sense.
+   Time spent in the app does not measure recall.
 6. **Bring your own data.**
    The repository ships no word lists, books or test questions.
    Lists are imported by the learner; definitions come from open sources or are generated.
